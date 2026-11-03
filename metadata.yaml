@@ -1,0 +1,9 @@
+name: astrbot_plugin_active_reply_rate
+desc: 接管 AstrBot 自带的群聊主动回复（概率回复），可以给每个群单独设置主动回复概率；没单独设置的群用默认概率。触发流程和自带的一样，只是概率按群取。
+help: 先在 AstrBot 配置里关掉自带的「主动回复」（群聊上下文感知保持开启），本插件才会接管；自带的没关时本插件不工作，只在日志里提醒一次，避免两边一起插话。插件配置里填默认概率和「群号=概率」列表，改完保存即可生效。
+version: v1.0.0
+author: AlanBacker
+repo: "https://github.com/AlanBacker/astrbot_plugin_active_reply_rate"
+display_name: 按群主动回复概率
+short_desc: 给每个群单独设置主动插话的概率。
+astrbot_version: ">=4.29.0"

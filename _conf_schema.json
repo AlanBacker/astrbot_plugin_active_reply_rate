@@ -1,0 +1,17 @@
+{
+  "default_probability": {
+    "description": "默认主动回复概率",
+    "type": "float",
+    "hint": "没在下面单独设置的群用这个概率，0~1 之间，0.02 就是平均每 50 条消息插一次话。填 0 表示这些群都不主动回复。",
+    "default": 0.02
+  },
+  "group_probabilities": {
+    "description": "按群设置的概率",
+    "type": "list",
+    "items": {
+      "type": "string"
+    },
+    "hint": "一行一个，格式「群号=概率」，例如 123456789=0.1。也可以写完整会话 ID，例如 napcatqq:GroupMessage:123456789=0.1（同时写了以会话 ID 为准）。概率填 0 表示这个群不主动回复。",
+    "default": []
+  }
+}
